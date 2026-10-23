@@ -242,5 +242,49 @@
     "date_formatted": "19/02/2014",
     "image_url": "posts/imagens/36-a-vida-img1.png",
     "filename": "36-2014-a-vida.md"
+  },
+  {
+    "id": "35-2014-a-divergência",
+    "title": "A Divergência",
+    "subtitle": "A princípio o homem existia em espírito. Uma reflexão sobre a criação, a queda e a esperança do retorno espiritual.",
+    "category": "ESPIRITUALIDADE & FÉ",
+    "author": "João de Brito Freires",
+    "date": "2014-02-28",
+    "date_formatted": "28/02/2014",
+    "image_url": "posts/imagens/35-a-divergência-img1.jpg",
+    "filename": "35-2014-a-divergência.md"
+  },
+  {
+    "id": "34-2014-tudo-é-realmente-natural",
+    "title": "Tudo é realmente natural?",
+    "subtitle": "Reflexão sobre a banalização da violência, a crise de valores na sociedade e o apelo para que cada um faça a sua parte.",
+    "category": "OPINIÃO / REFLEXÕES",
+    "author": "João de Brito Freires",
+    "date": "2014-03-12",
+    "date_formatted": "12/03/2014",
+    "image_url": "posts/imagens/34-tudo-é-realmente-natural-img1.png",
+    "filename": "34-2014-tudo-é-realmente-natural.md"
+  },
+  {
+    "id": "33-2014-reação-a-uma-agressão",
+    "title": "REAÇÃO A UMA AGRESSÃO.",
+    "subtitle": "Seja sensato. Não revide uma agressão, porque aquele que o agride pode estar tomado por uma força negativa.",
+    "category": "OPINIÃO / REFLEXÕES",
+    "author": "João de Brito Freires",
+    "date": "2014-04-09",
+    "date_formatted": "09/04/2014",
+    "image_url": "posts/imagens/33-reação-a-uma-agressão-img1.png",
+    "filename": "33-2014-reação-a-uma-agressão.md"
+  },
+  {
+    "id": "32-2014-mutirão-nacional-da-saúde",
+    "title": "MUTIRÃO NACIONAL DA SAÚDE",
+    "subtitle": "Proposta de mobilização nacional e realocação orçamentária para salvar vidas e zerar as filas da saúde pública no Brasil.",
+    "category": "POLÍTICA & SOCIEDADE",
+    "author": "João de Brito Freires",
+    "date": "2014-04-17",
+    "date_formatted": "17/04/2014",
+    "image_url": "posts/imagens/32-mutirão-nacional-da-saúde-img1.jpg",
+    "filename": "32-2014-mutirão-nacional-da-saúde.md"
   }
 ]

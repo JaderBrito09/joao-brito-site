@@ -25,8 +25,8 @@
 | 05 | **11/09/2026** | 🟢 Publicado | **Feliz 2014** (`41-2013-feliz-2014.md`) | **Caça aos Gatos-Ratos** (`40-2014-caça-aos-gatos-ratos.md`) |
 | 06 | **18/09/2026** | 🟢 Publicado | **A Alegria** (`39-2014-a-alegria.md`) | **Quer Viver Mais Feliz? Use Tempero** (`38-2014-quer-viver-ainda-mais-feliz-use-tempero.md`) |
 | 07 | **25/09/2026** | 🟢 Publicado | **Que País é Este?** (`37-2014-que-país-é-este.md`) | **A Vida** (`36-2014-a-vida.md`) |
-| 08 | **02/10/2026** | ⏳ Pendente | **A Divergência** (`35-2014-a-divergência.md`) | **Tudo é Realmente Natural?** (`34-2014-tudo-é-realmente-natural.md`) |
-| 09 | **09/10/2026** | ⏳ Pendente | **Reação a uma Agressão** (`33-2014-reação-a-uma-agressão.md`) | **Mutirão Nacional da Saúde** (`32-2014-mutirão-nacional-da-saúde.md`) |
+| 08 | **02/10/2026** | 🟢 Publicado | **A Divergência** (`35-2014-a-divergência.md`) | **Tudo é Realmente Natural?** (`34-2014-tudo-é-realmente-natural.md`) |
+| 09 | **09/10/2026** | 🟢 Publicado | **Reação a uma Agressão** (`33-2014-reação-a-uma-agressão.md`) | **Mutirão Nacional da Saúde** (`32-2014-mutirão-nacional-da-saúde.md`) |
 | 10 | **16/10/2026** | ⏳ Pendente | **Copa do Mundo no Brasil** (`31-2014-copa-do-mundo-no-brasil.md`) | **Mãezinha** (`30-2014-mãezinha.md`) |
 | 11 | **23/10/2026** | ⏳ Pendente | **Casinha** (`29-2014-casinha.md`) | **Deus Criou o Homem; O Homem Criou a Bomba** (`28-2014-deus-criou-o-homem-o-homem-criou-a-bomba.md`) |
 | 12 | **30/10/2026** | ⏳ Pendente | **Os Carniceiros** (`27-2014-os-carniceiros.md`) | **A Sogra** (`26-2014-a-sogra.md`) |
