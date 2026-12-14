@@ -286,5 +286,27 @@
     "date_formatted": "17/04/2014",
     "image_url": "posts/imagens/32-mutirão-nacional-da-saúde-img1.jpg",
     "filename": "32-2014-mutirão-nacional-da-saúde.md"
+  },
+  {
+    "id": "31-2014-copa-do-mundo-no-brasil",
+    "title": "COPA DO MUNDO NO BRASIL.",
+    "subtitle": "Reflexão sobre a Copa do Mundo no Brasil e o apelo por recursos para a saúde pública e o atendimento digno ao povo.",
+    "category": "POLÍTICA & SOCIEDADE",
+    "author": "João de Brito Freires",
+    "date": "2014-04-22",
+    "date_formatted": "22/04/2014",
+    "image_url": "posts/imagens/31-copa-do-mundo-no-brasil-img1.png",
+    "filename": "31-2014-copa-do-mundo-no-brasil.md"
+  },
+  {
+    "id": "30-2014-mãezinha",
+    "title": "Mãezinha",
+    "subtitle": "Homenagem e reconhecimento à figura materna: a pessoa mais importante sobre a face da terra.",
+    "category": "OPINIÃO / REFLEXÕES",
+    "author": "João de Brito Freires",
+    "date": "2014-05-08",
+    "date_formatted": "08/05/2014",
+    "image_url": "posts/imagens/30-mãezinha-img1.png",
+    "filename": "30-2014-mãezinha.md"
   }
 ]
